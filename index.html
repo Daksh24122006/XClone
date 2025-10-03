@@ -1,0 +1,401 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>X</title>
+  <link rel="shortcut icon" href="https://abs.twimg.com/favicons/twitter-pip.3.ico" />
+  <script src="https://cdn.tailwindcss.com"></script>
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined" rel="stylesheet" />
+</head>
+
+<body class="bg-black text-white">
+  <div class="flex flex-row w-full min-h-screen mx-auto max-w-screen-2xl">
+    <aside class="flex flex-col pl-2 sm:pl-4 lg:pl-20 w-16 sm:w-20 lg:w-auto lg:flex-1" aria-label="Main sidebar">
+      <div class="logo w-8 h-8 flex justify-center items-center m-4 shrink-0">
+        <svg viewBox="0 0 24 24" fill="white" class="w-full h-full" aria-label="Logo">
+          <path
+            d="M21.742 21.75l-7.563-11.179 7.056-8.321h-2.456l-5.691 6.714-4.54-6.714H2.359l7.29 10.776L2.25 21.75h2.456l6.035-7.118 4.818 7.118h6.191-.008zM7.739 3.818L18.81 20.182h-2.447L5.29 3.818h2.447z">
+          </path>
+        </svg>
+      </div>
+
+      <nav class="sidebar font-medium">
+        <ul class="flex flex-col gap-2 lg:gap-3 p-2 lg:p-5">
+          <li>
+            <button
+              class="flex items-center gap-4 p-3 rounded-full hover:bg-gray-900 transition-colors w-full lg:pr-8 group"
+              aria-label="Home">
+              <span class="material-symbols-outlined text-2xl">home</span>
+              <span class="hidden lg:block text-lg font-semibold">Home</span>
+            </button>
+          </li>
+          <li>
+            <button
+              class="flex items-center gap-4 p-3 rounded-full hover:bg-gray-900 transition-colors w-full lg:pr-8 group"
+              aria-label="Explore">
+              <span class="material-symbols-outlined text-2xl">search</span>
+              <span class="hidden lg:block text-lg">Explore</span>
+            </button>
+          </li>
+          <li>
+            <button
+              class="flex items-center gap-4 p-3 rounded-full hover:bg-gray-900 transition-colors w-full lg:pr-8 group"
+              aria-label="Notifications">
+              <span class="material-symbols-outlined text-2xl">notifications</span>
+              <span class="hidden lg:block text-lg">Notifications</span>
+            </button>
+          </li>
+          <li>
+            <button
+              class="flex items-center gap-4 p-3 rounded-full hover:bg-gray-900 transition-colors w-full lg:pr-8 group"
+              aria-label="Messages">
+              <span class="material-symbols-outlined text-2xl">mail</span>
+              <span class="hidden lg:block text-lg">Messages</span>
+            </button>
+          </li>
+          <li class="hidden sm:block">
+            <button
+              class="flex items-center gap-4 p-3 rounded-full hover:bg-gray-900 transition-colors w-full lg:pr-8 group"
+              aria-label="Bookmarks">
+              <span class="material-symbols-outlined text-2xl">bookmark</span>
+              <span class="hidden lg:block text-lg">Bookmarks</span>
+            </button>
+          </li>
+          <li class="hidden sm:block">
+            <button
+              class="flex items-center gap-4 p-3 rounded-full hover:bg-gray-900 transition-colors w-full lg:pr-8 group"
+              aria-label="Lists">
+              <span class="material-symbols-outlined text-2xl">list</span>
+              <span class="hidden lg:block text-lg">Lists</span>
+            </button>
+          </li>
+          <li class="hidden sm:block">
+            <button
+              class="flex items-center gap-4 p-3 rounded-full hover:bg-gray-900 transition-colors w-full lg:pr-8 group"
+              aria-label="Profile">
+              <span class="material-symbols-outlined text-2xl">account_circle</span>
+              <span class="hidden lg:block text-lg">Profile</span>
+            </button>
+          </li>
+          <li>
+            <button
+              class="flex items-center gap-4 p-3 rounded-full hover:bg-gray-900 transition-colors w-full lg:pr-8 group"
+              aria-label="More">
+              <span class="material-symbols-outlined text-2xl">more_horiz</span>
+              <span class="hidden lg:block text-lg">More</span>
+            </button>
+          </li>
+        </ul>
+      </nav>
+    </aside>
+
+    <main class="flex-1 border-x border-white border-opacity-20 flex flex-col min-w-0">
+      <section
+        class="top flex items-center border-b border-white border-opacity-20 sticky top-0 bg-black bg-opacity-65 backdrop-blur-lg z-10">
+        <div class="tab flex-1 text-center py-4 relative group text-sm sm:text-base font-semibold" tabindex="0">
+          For You
+          <span class="absolute bottom-0 left-1/2 transform -translate-x-1/2 w-12 h-1 bg-red-500 rounded-full"></span>
+        </div>
+        <div
+          class="tab flex-1 text-center py-4 relative group text-sm sm:text-base text-gray-400 hover:text-white transition-colors"
+          tabindex="0">
+          Following
+          <span class="absolute bottom-0 left-1/2 transform -translate-x-1/2 w-0 h-1 bg-red-500 rounded-full"></span>
+        </div>
+        <div
+          class="setting flex items-center justify-center px-2 sm:px-4 hover:bg-gray-900 transition-colors rounded-full h-10 w-10 sm:h-12 sm:w-12"
+          aria-label="Settings">
+          <span class="material-symbols-outlined text-xl sm:text-2xl">settings</span>
+        </div>
+      </section>
+
+      <section class="flex flex-col gap-2 p-3 sm:p-4 border-b border-white border-opacity-20">
+        <div class="flex items-center gap-2 sm:gap-4">
+          <img class="h-8 w-8 sm:h-10 sm:w-10 rounded-full object-cover bg-gray-700" src="DakshSinha.jpg"
+            alt="User Profile" />
+          <input type="text" placeholder="What is happening?!"
+            class="bg-transparent border-0 px-2 py-2 w-full focus:outline-none text-sm sm:text-base"
+            aria-label="Post Input" />
+        </div>
+        <div class="flex items-center gap-2 text-red-500 font-light text-xs sm:text-sm">
+          <span class="material-symbols-outlined text-sm sm:text-base">public</span>
+          <span class="mt-0.5">Everyone can reply</span>
+        </div>
+        <div class="flex items-center gap-2 sm:gap-3 mt-2 sm:mt-4 text-red-500">
+          <span
+            class="material-symbols-outlined hover:bg-gray-900 p-1 rounded text-lg sm:text-xl transition-colors">photo</span>
+          <span
+            class="material-symbols-outlined hover:bg-gray-900 p-1 rounded text-lg sm:text-xl transition-colors">gif_box</span>
+          <span
+            class="material-symbols-outlined hover:bg-gray-900 p-1 rounded text-lg sm:text-xl hidden sm:inline transition-colors">list</span>
+          <span
+            class="material-symbols-outlined hover:bg-gray-900 p-1 rounded text-lg sm:text-xl transition-colors">sentiment_satisfied</span>
+          <span
+            class="material-symbols-outlined hover:bg-gray-900 p-1 rounded text-lg sm:text-xl hidden sm:inline transition-colors">calendar_clock</span>
+          <span
+            class="material-symbols-outlined hover:bg-gray-900 p-1 rounded text-lg sm:text-xl hidden sm:inline transition-colors">location_on</span>
+          <button
+            class="ml-auto bg-white text-black font-semibold px-3 sm:px-4 py-1 rounded-full border hover:bg-gray-200 transition-colors text-sm sm:text-base">
+            Post
+          </button>
+        </div>
+      </section>
+
+      <div class="posts">
+        <article class="post flex gap-2 sm:gap-3 p-3 sm:p-4 border-b border-white border-opacity-20"
+          aria-label="Post by Sundar Pichai">
+          <img class="h-8 w-8 sm:h-10 sm:w-10 rounded-full object-cover bg-gray-700"
+            src="https://pbs.twimg.com/profile_images/1710036756731510784/FyfFgM-B_400x400.jpg"
+            alt="Profile picture of Sundar Pichai" />
+          <div class="min-w-0 flex-1">
+            <h2 class="font-bold text-sm sm:text-base">Sundar Pichai <span
+                class="text-gray-500 font-normal text-xs sm:text-sm">@sundarpichai</span></h2>
+            <p class="text-xs sm:text-sm mt-1">
+              New Gemini Robotics 1.5 models will enable robots to better reason, plan ahead, use digital tools like
+              Search, and transfer learning from one kind of robot to another. Our next big step towards general-purpose
+              robots that are truly helpful — you can see how the robot reasons as it sorts laundry in the video below.
+            </p>
+            <img class="rounded-lg mt-2 w-full bg-gray-800" src="AI.jpg" alt="AI Generated Abstract Shapes" />
+            <div class="flex justify-between items-center mt-3 max-w-md">
+              <button class="flex items-center gap-1 text-gray-500 hover:text-red-500 transition-colors">
+                <span class="material-symbols-outlined text-lg sm:text-xl">comment</span>
+                <span class="text-xs">9k</span>
+              </button>
+              <button class="flex items-center gap-1 text-gray-500 hover:text-green-500 transition-colors">
+                <span class="material-symbols-outlined text-lg sm:text-xl">repeat</span>
+                <span class="text-xs">1.3k</span>
+              </button>
+              <button class="flex items-center gap-1 text-gray-500 hover:text-red-500 transition-colors">
+                <span class="material-symbols-outlined text-lg sm:text-xl">favorite</span>
+                <span class="text-xs">15.9k</span>
+              </button>
+              <button class="flex items-center gap-1 text-gray-500 hover:text-red-500 transition-colors">
+                <span class="material-symbols-outlined text-lg sm:text-xl">query_stats</span>
+                <span class="text-xs hidden sm:inline">52k</span>
+              </button>
+              <button class="text-gray-500 hover:text-red-500 transition-colors hidden sm:inline">
+                <span class="material-symbols-outlined text-lg sm:text-xl">bookmark</span>
+              </button>
+              <button class="text-gray-500 hover:text-red-500 transition-colors hidden sm:inline">
+                <span class="material-symbols-outlined text-lg sm:text-xl">ios_share</span>
+              </button>
+            </div>
+          </div>
+        </article>
+
+        <article class="post flex gap-2 sm:gap-3 p-3 sm:p-4 border-b border-white border-opacity-20"
+          aria-label="Post by Satya Nadella">
+          <img class="h-8 w-8 sm:h-10 sm:w-10 rounded-full object-cover bg-gray-700" src="Satya Nadella.jpg"
+            alt="Profile picture of Satya Nadella" />
+          <div class="min-w-0 flex-1">
+            <h2 class="font-bold text-sm sm:text-base">Satya Nadella <span
+                class="text-gray-500 font-normal text-xs sm:text-sm">@satyanadella</span></h2>
+            <p class="text-xs sm:text-sm mt-1">
+              Our approach to AI infra is simple: build the most fungible and flexible fleet to meet the real world's
+              needs across inference and training as @scottgu shared with @Kantrowitz. And we are already doing it at
+              scale today, as we power the biggest AI workloads like Copilot and ChatGPT, APIs that power 3P products &
+              enterprise workloads and high scale training.
+            </p>
+            <img class="rounded-lg mt-2 w-full bg-gray-800" src="Microsoft AI.jpg" alt="Microsoft AI" />
+            <div class="flex justify-between items-center mt-3 max-w-md">
+              <button class="flex items-center gap-1 text-gray-500 hover:text-red-500 transition-colors">
+                <span class="material-symbols-outlined text-lg sm:text-xl">comment</span>
+                <span class="text-xs">9k</span>
+              </button>
+              <button class="flex items-center gap-1 text-gray-500 hover:text-green-500 transition-colors">
+                <span class="material-symbols-outlined text-lg sm:text-xl">repeat</span>
+                <span class="text-xs">1.3k</span>
+              </button>
+              <button class="flex items-center gap-1 text-gray-500 hover:text-red-500 transition-colors">
+                <span class="material-symbols-outlined text-lg sm:text-xl">favorite</span>
+                <span class="text-xs">15.9k</span>
+              </button>
+              <button class="flex items-center gap-1 text-gray-500 hover:text-red-500 transition-colors">
+                <span class="material-symbols-outlined text-lg sm:text-xl">query_stats</span>
+                <span class="text-xs hidden sm:inline">52k</span>
+              </button>
+              <button class="text-gray-500 hover:text-red-500 transition-colors hidden sm:inline">
+                <span class="material-symbols-outlined text-lg sm:text-xl">bookmark</span>
+              </button>
+              <button class="text-gray-500 hover:text-red-500 transition-colors hidden sm:inline">
+                <span class="material-symbols-outlined text-lg sm:text-xl">ios_share</span>
+              </button>
+            </div>
+          </div>
+        </article>
+
+        <article class="post flex gap-2 sm:gap-3 p-3 sm:p-4 border-b border-white border-opacity-20"
+          aria-label="Post by Mark Zuckerberg">
+          <img class="h-8 w-8 sm:h-10 sm:w-10 rounded-full object-cover bg-gray-700" src="Mark Zukerberg.jpg"
+            alt="Profile picture of Mark Zuckerberg" />
+          <div class="min-w-0 flex-1">
+            <h2 class="font-bold text-sm sm:text-base">Mark Zuckerberg <span
+                class="text-gray-500 font-normal text-xs sm:text-sm">@finkd</span></h2>
+            <img class="rounded-lg mt-2 w-full bg-gray-800" src="Mark Zukerberg.jpeg" alt="Meme" />
+            <div class="flex justify-between items-center mt-3 max-w-md">
+              <button class="flex items-center gap-1 text-gray-500 hover:text-red-500 transition-colors">
+                <span class="material-symbols-outlined text-lg sm:text-xl">comment</span>
+                <span class="text-xs">9k</span>
+              </button>
+              <button class="flex items-center gap-1 text-gray-500 hover:text-green-500 transition-colors">
+                <span class="material-symbols-outlined text-lg sm:text-xl">repeat</span>
+                <span class="text-xs">1.3k</span>
+              </button>
+              <button class="flex items-center gap-1 text-gray-500 hover:text-red-500 transition-colors">
+                <span class="material-symbols-outlined text-lg sm:text-xl">favorite</span>
+                <span class="text-xs">15.9k</span>
+              </button>
+              <button class="flex items-center gap-1 text-gray-500 hover:text-red-500 transition-colors">
+                <span class="material-symbols-outlined text-lg sm:text-xl">query_stats</span>
+                <span class="text-xs hidden sm:inline">52k</span>
+              </button>
+              <button class="text-gray-500 hover:text-red-500 transition-colors hidden sm:inline">
+                <span class="material-symbols-outlined text-lg sm:text-xl">bookmark</span>
+              </button>
+              <button class="text-gray-500 hover:text-red-500 transition-colors hidden sm:inline">
+                <span class="material-symbols-outlined text-lg sm:text-xl">ios_share</span>
+              </button>
+            </div>
+          </div>
+        </article>
+      </div>
+    </main>
+
+    <aside class="hidden xl:block xl:flex-1 overflow-y-auto">
+      <div class="search m-3">
+        <input type="text" placeholder="Search X"
+          class="bg-gray-900 border border-white border-opacity-20 rounded-full px-5 py-3 mt-5 focus:outline-none focus:ring-2 focus:ring-red-500 w-full"
+          aria-label="Search X" />
+      </div>
+
+      <section class="whats m-3 border border-white border-opacity-20 rounded-xl p-3">
+        <h1 class="text-xl font-bold mb-3">What's happening</h1>
+        <div class="flex items-center gap-3 mb-4">
+          <img class="w-20 h-20 rounded-lg object-cover bg-gray-700"
+            src="https://pbs.twimg.com/semantic_core_img/1967762431205089280/uMDTBprg?format=jpg&name=240x240"
+            alt="Stockton Street Live" />
+          <aside>
+            <h2 class="text-base font-bold">Stockton Street</h2>
+            <p class="font-light text-sm text-red-500">LIVE</p>
+          </aside>
+        </div>
+        <div class="content mt-4 space-y-3">
+          <div>
+            <div class="flex justify-between items-center px-2 py-1">
+              <p class="flex items-center gap-2 text-sm font-light text-gray-400">
+                <span>Sports</span>
+                <span class="w-1 h-1 bg-gray-400 rounded-full"></span>
+                <span>Trending</span>
+              </p>
+              <span class="material-symbols-outlined text-gray-400">more_horiz</span>
+            </div>
+            <h1 class="font-bold ml-2">Virat Kohli</h1>
+            <p class="text-sm font-light text-gray-400 ml-2">445.7K Posts</p>
+          </div>
+          <div>
+            <div class="flex justify-between items-center px-2 py-1">
+              <p class="flex items-center gap-2 text-sm font-light text-gray-400">
+                <span>Politics</span>
+                <span class="w-1 h-1 bg-gray-400 rounded-full"></span>
+                <span>Trending</span>
+              </p>
+              <span class="material-symbols-outlined text-gray-400">more_horiz</span>
+            </div>
+            <h1 class="font-bold ml-2">Narendra Modi</h1>
+            <p class="text-sm font-light text-gray-400 ml-2">559.7k Posts</p>
+          </div>
+          <div>
+            <div class="flex justify-between items-center px-2 py-1">
+              <p class="flex items-center gap-2 text-sm font-light text-gray-400">
+                <span>Events</span>
+                <span class="w-1 h-1 bg-gray-400 rounded-full"></span>
+                <span>Trending</span>
+              </p>
+              <span class="material-symbols-outlined text-gray-400">more_horiz</span>
+            </div>
+            <h1 class="font-bold ml-2">Dussehra 2025</h1>
+            <p class="text-sm font-light text-gray-400 ml-2">745.7K Posts</p>
+          </div>
+        </div>
+        <div class="ml-2 text-red-500 mt-3">
+          <p>Show More</p>
+        </div>
+      </section>
+
+      <section class="whats m-3 border border-white border-opacity-20 rounded-xl p-4">
+        <h1 class="text-xl font-bold mb-4">Who to Follow</h1>
+        <div class="flex flex-col gap-4">
+          <div class="flex justify-between items-center">
+            <div class="flex items-center gap-3">
+              <img class="h-10 w-10 rounded-full object-cover"
+                src="https://pbs.twimg.com/profile_images/1562753500726976514/EPSUNyR3_400x400.jpg" alt="Virat Kohli" />
+              <div>
+                <h2 class="font-bold text-sm">Virat Kohli</h2>
+                <p class="text-xs text-gray-400">@imVkohli</p>
+              </div>
+            </div>
+            <button
+              class="bg-white text-black text-xs px-3 py-1 rounded-full font-semibold hover:bg-gray-200 transition-colors"
+              aria-label="Follow Virat Kohli">
+              Follow
+            </button>
+          </div>
+          <div class="flex justify-between items-center">
+            <div class="flex items-center gap-3">
+              <img class="h-10 w-10 rounded-full object-cover"
+                src="https://pbs.twimg.com/profile_images/1833509376528945157/5AeMNn9f_400x400.jpg"
+                alt="Narendra Modi" />
+              <div>
+                <h2 class="font-bold text-sm">Narendra Modi</h2>
+                <p class="text-xs text-gray-400">@narendramodi</p>
+              </div>
+            </div>
+            <button
+              class="bg-white text-black text-xs px-3 py-1 rounded-full font-semibold hover:bg-gray-200 transition-colors"
+              aria-label="Follow Narendra Modi">
+              Follow
+            </button>
+          </div>
+          <div class="flex justify-between items-center">
+            <div class="flex items-center gap-3">
+              <img class="h-10 w-10 rounded-full object-cover"
+                src="https://pbs.twimg.com/profile_images/1673287602957594626/-mPsrmGn_400x400.jpg"
+                alt="Hrithik Roshan" />
+              <div>
+                <h2 class="font-bold text-sm">Hrithik Roshan</h2>
+                <p class="text-xs text-gray-400">@iHrithik</p>
+              </div>
+            </div>
+            <button
+              class="bg-white text-black text-xs px-3 py-1 rounded-full font-semibold hover:bg-gray-200 transition-colors"
+              aria-label="Follow Hrithik Roshan">
+              Follow
+            </button>
+          </div>
+        </div>
+        <div class="mt-4 text-red-500">
+          Show More
+        </div>
+      </section>
+
+      <footer class="text-xs text-gray-400 p-4 border-t border-white border-opacity-20 mt-4">
+        <div class="flex flex-wrap gap-2">
+          <a href="#" class="hover:underline">Terms of Service</a>
+          <span>|</span>
+          <a href="#" class="hover:underline">Privacy Policy</a>
+          <span>|</span>
+          <a href="#" class="hover:underline">Cookie Policy</a>
+          <span>|</span>
+          <a href="#" class="hover:underline">Accessibility</a>
+          <span>|</span>
+          <a href="#" class="hover:underline">Ads info</a>
+        </div>
+        <div class="mt-2">© 2025 X Corp.</div>
+      </footer>
+    </aside>
+  </div>
+</body>
+
+</html>
